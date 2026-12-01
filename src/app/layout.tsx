@@ -17,6 +17,15 @@ export const metadata: Metadata = {
 		"Registro de Visitas | Proyecto Cuenca Lambaré — Contraloría Ciudadana",
 	description:
 		"Plataforma de relevamiento y registro de datos para la evaluación del acceso al agua potable, saneamiento básico y participación ciudadana en la Cuenca de Lambaré.",
+	icons: {
+		icon: "/favicon.ico",
+		apple: "/apple-touch-icon.png", // <-- Esta línea hace que iPhone reconozca el ícono
+	},
+	appleWebApp: {
+		capable: true,
+		statusBarStyle: "default",
+		title: "CCLCB",
+	},
 };
 
 export default function RootLayout({

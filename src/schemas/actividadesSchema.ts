@@ -16,7 +16,7 @@ export const reunionSchema = z.object({
 export const notaPresentadaSchema = z.object({
 	fecha: fechaSchema,
 	destinatario: z.string().trim().min(1, "El destinatario es obligatorio."),
-	medio_envio: z.enum(["Nota", "Mail", "whatsapp"], {
+	medio_envio: z.enum(["Nota", "Mail", "Whatsapp"], {
 		error: "Seleccioná un medio de envío.",
 	}),
 	mesa_entrada_numero: z

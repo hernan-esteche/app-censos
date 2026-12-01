@@ -1,4 +1,4 @@
-export type MedioEnvio = "Nota" | "Mail" | "whatsapp";
+export type MedioEnvio = "Nota" | "Mail" | "Whatsapp";
 
 export interface Reunion {
 	id: string;
